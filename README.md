@@ -112,3 +112,12 @@ The model's performance is based on a relatively small dataset and should not be
 **Vansh Malhotra**
 
 GitHub: [Malhotravansh26](https://github.com/Malhotravansh26)
+## Screenshots
+
+### Student Input Form
+
+![Student Input Form](screenshots/input_form.png)
+
+### Prediction Result
+
+![Prediction Result](screenshots/prediction_result.png)
