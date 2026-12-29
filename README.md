@@ -115,9 +115,7 @@ GitHub: [Malhotravansh26](https://github.com/Malhotravansh26)
 ## Screenshots
 
 ### Student Input Form
-
 ![Student Input Form](screenshots/input_form.png)
 
 ### Prediction Result
-
 ![Prediction Result](screenshots/prediction_result.png)
